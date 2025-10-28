@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Multi-Modal Showcase",
+  "description": "An advanced web application demonstrating a wide range of Gemini API capabilities, including image and video analysis, text-to-speech, chat, mapping, audio transcription, video generation, and low-latency responses.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
